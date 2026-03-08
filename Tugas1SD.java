@@ -1,0 +1,24 @@
+public class Tugas1SD {
+    public static void main(String[] args) {
+        int[] x = {20, 15, 90, 13, 26 };
+        int n = x.length;
+        int temp = 0;
+
+        for (int i = 0; i < n - 1; i++){
+            int min = i;
+            for (int j = i + 1; j < n; j++){
+                if (x[j] < x[min]){
+                    min = j;
+                }
+            }
+            if (min !=i){
+                temp = x[i];
+                x[i] = x[min];
+                x[min] = temp;
+            }
+            for (int o = 0; o < n; o++){
+                System.out.println(x[o] + (o==n - 1? "\n" : ", "));
+            }
+        }
+    }
+}
